@@ -8,7 +8,8 @@
 ## Estructura del manual
 
 ```
-Manifiesto (sin número)
+Introducción (sin número)
+Manifiesto Cyberciruja, 2021 (sin número)
 Cómo usar este manual (sin número)
 
 PARTE 1 — El movimiento Cyberciruja

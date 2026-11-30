@@ -53,7 +53,7 @@
 
 ## Lecturas recomendadas {.unnumbered}
 
-- Manifiesto Cyberciruja (2021): <https://rebelion.digital/2021/03/05/manifiesto-cyberciruja/>
+- Manifiesto Cyberciruja (2021), reproducido al comienzo de este libro: <https://rebelion.digital/2021/03/05/manifiesto-cyberciruja/>
 - Balance Nacional Cyberciruja 2024: <https://cybercirujas.sutty.nl/2024/12/24/balance-cyberciruja-de-2024.html>
 - Primer Censo Nacional Cyberciruja (Bordone, 2025): <https://mebordone.com.ar/2025/08/08/radiografia-de-un-movimiento-presentamos-el-primer-censo-nacional-cyberciruja/>
 - Nieto, P.S., Bordone, M.E. y Rojo, C. (2025). "El movimiento Cybercirujas de Argentina". Artículo académico.
