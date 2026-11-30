@@ -8,7 +8,7 @@ Licencia: [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) — d
 
 ## Leer el borrador actual
 
-La edición publicada (PDF y EPUB) está en el [release edicion-2026.11.30](https://github.com/mebordone/manual-del-buen-cyberciruja/releases/tag/edicion-2026.11.30).
+La edición publicada (PDF y EPUB) está en el [release edicion-2026.11.30](https://github.com/mebordone/manual-del-buen-cyberciruja/releases/tag/edicion-2026.11.30). Qué cambió en cada edición está en el [historial de cambios](CHANGELOG.md).
 
 Si llegás de afuera, el índice ya mapea el movimiento:
 
