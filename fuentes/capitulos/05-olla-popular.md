@@ -50,6 +50,7 @@ No es necesario tener acceso garantizado a electricidad. La olla no depende de e
 
 - **Mesa de recepción:** el corazón de la olla (ver más abajo). Al menos dos o tres voluntarios/as de Cybercirujas.
 - **Acompañamiento general:** para responder preguntas, explicar cómo funciona la olla, generar conversación.
+- **Referentes identificables:** quienes llevan un colgante con el logo y a quienes se acude ante cualquier duda o situación incómoda.
 
 ### Durante el evento: la mesa de recepción
 
@@ -66,6 +67,16 @@ La mesa de recepción es el mecanismo que hace funcionar la circulación de hard
    - Si hay **más de un interesado**, se resuelve con un juego o sorteo entre quienes quieren el mismo objeto. Esto convierte una potencial tensión en un momento de diversión colectiva.
 
 Esta lógica evita la acumulación y hace que la olla funcione como un espacio genuinamente comunitario, no como una feria informal.
+
+### Convivencia en la olla
+
+El código de conducta (ver Capítulo 2) rige también en la olla. En Córdoba lo bajaron a una hoja corta, con el tono de la propia olla. Dice, en esencia:
+
+- **Cómo se ordena.** Se espera a que lleguen los aparatos. Las personas referentes de Cybercirujas, que llevan un colgante con el logo, los ordenan, y recién después se pasa a retirar lo que sirva.
+- **Lo justo.** Llevarse lo que sirve, en la cantidad justa, para que otras personas también puedan llevarse lo que les hace falta. Ayudar a quien lo necesite a encontrar lo que busca.
+- **Cuidado con el cuerpo.** Evitar que alguien se lastime al manipular un aparato. Acercarse con cuidado, pensando en las demás personas.
+
+Es un buen modelo para copiar y adaptar en la olla de tu ciudad.
 
 ### Al terminar
 

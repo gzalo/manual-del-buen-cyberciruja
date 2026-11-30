@@ -15,6 +15,8 @@ Este libro es una compilación. La licencia del conjunto es [CC0](https://creati
 - *Guía de diagnóstico rápida* — mebordone. Es la base del capítulo de diagnóstico.
 - *Manual del buen instalador*, v1.1 (marzo 2026) — mebordone, CC0. Es la base del capítulo de instalación de Linux.
 - *Manifiesto Cyberciruja* (2021), publicado en [rebelion.digital](https://rebelion.digital/2021/03/05/manifiesto-cyberciruja/). Se reproduce al comienzo del libro, con el conocimiento de Soldan.
+- *Código de conducta Cyberciruja*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El libro lo resume con palabras propias y enlaza el texto vigente: <https://cybercirujas.rebelion.digital/codigo_de_conducta.html>.
+- Volante de la Olla Popular de Cybercirujas Córdoba. Es la base de la subsección *Convivencia en la olla*.
 
 ## Del foro y de la comunidad {.unnumbered}
 

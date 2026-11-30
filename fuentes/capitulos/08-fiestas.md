@@ -35,7 +35,7 @@ También es una forma de financiamiento y difusión: la fiesta convoca a persona
 
 - Tener un equipo de organización visible y accesible.
 - Si hay feria o stands: coordinar horarios para que tengan visibilidad antes de que el evento se vuelva más festivo.
-- Cuidar el ambiente: las fiestas Cybercirujas son espacios de la comunidad, no eventos comerciales. El código de conducta del movimiento aplica.
+- Cuidar el ambiente: las fiestas Cybercirujas son espacios de la comunidad, no eventos comerciales. El código de conducta del movimiento aplica (ver *Acuerdos de convivencia* en el Capítulo 2). Conviene imprimir el resumen, dejarlo a la vista y que quien está en la puerta, en la barra y en el sonido sepa a quién avisar ante una situación de acoso o de incomodidad.
 
 ### Después del evento
 

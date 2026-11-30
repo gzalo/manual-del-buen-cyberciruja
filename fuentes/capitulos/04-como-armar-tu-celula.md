@@ -39,6 +39,24 @@ No necesitás permiso de nadie. No necesitás ser experta en todo. No necesitás
 - **Blog de Cybercirujas:** para publicar balances, experiencias y materiales.
 - **Encuentros Federales:** espacios presenciales de articulación nacional. Se realizaron en Córdoba (2023), Rosario (2024) y Buenos Aires (2025).
 
+## Acuerdos de convivencia: el código de conducta
+
+Un espacio abierto necesita acuerdos claros para que cualquiera pueda llegar sin miedo. Cybercirujas tiene un código de conducta nacional, escrito por la comunidad, que vale tanto en los encuentros presenciales como en los foros y chats.
+
+En pocas palabras:
+
+- **Lo que esperamos.** Recibir a cualquier persona, sin importar su edad, género, origen o nivel técnico. Preguntar antes de suponer, también el nombre y los pronombres. Pedir permiso antes de sacar fotos o compartir datos de alguien. Explicar sin condescendencia y no burlarse de quien está aprendiendo.
+- **Lo que no se acepta.** Discriminación, acoso (incluido el sexual), intimidación, grabaciones sin consentimiento, discurso de odio, difusión de datos privados, daños a equipos e instalaciones, y prácticas que pongan en riesgo legal a la comunidad. El fascismo no es una postura aceptable en estos espacios.
+- **Político, no partidario.** El movimiento tiene un contenido político fuerte, pero no se aceptan actividades de partidos políticos.
+- **Si pasa algo.** En un evento presencial se busca a alguien de la organización. Según la gravedad, se va desde un llamado de atención hasta la expulsión y la prohibición de volver. Quien denuncia de buena fe no sufre represalias, y se deja registro de lo ocurrido.
+
+Este es un resumen con palabras de este libro. El texto vigente está acá:
+
+- Resumen para imprimir, pensado para una hoja A3: <https://cybercirujas.rebelion.digital/codigo_de_conducta_resumido.pdf>
+- Código completo (se puede bajar en PDF al final de la página): <https://cybercirujas.rebelion.digital/codigo_de_conducta.html>
+
+Para tu célula: imprimí el resumen y pegalo a la vista en cada actividad, y acordá antes quién es la persona de la organización a quien se acude. El código está bajo licencia CC BY-SA 4.0. Si lo adaptan para su ciudad, hay que citar la fuente y compartir la adaptación con la misma licencia.
+
 ## Tensiones que van a aparecer
 
 Cybercirujas es un movimiento vivo, con debates internos reales. Es bueno saber que estas tensiones existen:

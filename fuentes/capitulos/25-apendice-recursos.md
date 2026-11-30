@@ -8,6 +8,8 @@
 - **Foro Rebelión Digital:** <https://cybercirujas.rebelion.digital/foro/>
 - **Canal de video (PeerTube):** <https://tube.undernet.uy/c/cybercirujas/videos>
 - **Telegram nacional:** buscar "Cybercirujas" en Telegram o pedir el link en el foro.
+- **Código de conducta, resumen para imprimir (hoja A3):** <https://cybercirujas.rebelion.digital/codigo_de_conducta_resumido.pdf>
+- **Código de conducta completo (CC BY-SA 4.0):** <https://cybercirujas.rebelion.digital/codigo_de_conducta.html>
 
 ## Cybercirujas Córdoba {.unnumbered}
 
