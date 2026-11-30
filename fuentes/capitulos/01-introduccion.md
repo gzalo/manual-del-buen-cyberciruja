@@ -1,10 +1,10 @@
 \newpage
 
-# Manifiesto Cyberciruja {.unnumbered}
+# Introducción {.unnumbered}
 
 > *"El uso de la tecnología no es neutral."*
 >
-> — Manifiesto Cyberciruja, 2021
+> — Cybercirujas, citado en Nieto, Bordone y Rojo (2025)
 
 Vivimos rodeados de computadoras que "ya no sirven". Las descartamos, las acumulamos en cajones, las dejamos en la vereda. Mientras tanto, hay personas que no tienen acceso a tecnología porque "es cara" o "es complicada". Algo no cierra.
 
